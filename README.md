@@ -1,7 +1,7 @@
 # Xanax 14.xx Payloads Mirror
 
 The new essential Xanax payloads for FW 14.xx, automatically mirrored from their source projects.
-This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) mirrors five PlayStation 5 payloads.
+This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) mirrors six PlayStation 5 payloads.
 
 ## Available Payloads
 
@@ -13,6 +13,7 @@ This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads
 | **nexHEN** | `v1.50` | Homebrew enabler for PS4 and PS5 with a native toolbox, plugins, cheats, game patches and a package installer. | `2026-12-25` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.50.elf) |
 | **Kacpers-ViceTuner** | `v2.6.0` | Adjusts graphics and performance settings for GTA VI. | `2026-12-25` | [Source](https://github.com/KacperFR/Kacpers-ViceTuner/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.6.0.elf) |
 | **ps5-discord-ng** | `1.0.7` | Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming (up to 4K60) with DAVE E2EE. | `2026-12-25` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-discord-ng_1.0.7.elf) |
+| **ElNino-Autoloader** | `elnino-v1.0.5` | Offline ElNino WebKit autoloader for PS5 14.00-14.42 that installs a homescreen jailbreak app and hands off to the autoloader/Payload Manager. | `2026-12-25` | [Source](https://github.com/eymenhuda/elnino-autoloader/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ElNinoAutoloader_elnino-v1.0.5.elf) |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
@@ -30,6 +31,9 @@ nexHEN is maintained by ItsJokerZz
 ([credits](https://github.com/ItsJokerZz/nexHEN#credits), [license](https://github.com/ItsJokerZz/nexHEN/blob/main/LICENSE)).
 ps5-discord-ng is maintained by geodox under the MIT license
 ([source](https://github.com/geodox/ps5-discord-ng), [license](https://github.com/geodox/ps5-discord-ng/blob/main/LICENSE)).
+ElNino Autoloader is maintained by eymenhuda, built on BreadJS, Ascend and GK1899's ElNino
+and itsPLK's ps5-webkit-autoloader under the GPL-3.0 license
+([credits](https://github.com/eymenhuda/elnino-autoloader#credits), [license](https://github.com/eymenhuda/elnino-autoloader/blob/main/LICENSE)).
 
 ## Catalog schema & icons
 

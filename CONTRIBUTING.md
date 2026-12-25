@@ -1,6 +1,6 @@
 # Payload requests
 
-This fork of [itsPLK's mirror](https://github.com/itsPLK/ps5-payloads-mirror) tracks Fenix46's ShadowMountPlus and kstuff-ng-14.xx (ElKerninoStuff), KacperFR's ViceTuner, ItsJokerZz's nexHEN and geodox's ps5-discord-ng.
+This fork of [itsPLK's mirror](https://github.com/itsPLK/ps5-payloads-mirror) tracks Fenix46's ShadowMountPlus and kstuff-ng-14.xx (ElKerninoStuff), KacperFR's ViceTuner, ItsJokerZz's nexHEN, geodox's ps5-discord-ng and eymenhuda's elnino-autoloader.
 
 ## Rules
 

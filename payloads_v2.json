@@ -71,6 +71,20 @@
       "category": "Social",
       "checksum": "cb0f4397febb8ce62c679edc7ac8b0e7cf46d8fa81f8fe26655101dcc367fa02",
       "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino-Autoloader",
+      "filename": "ElNinoAutoloader_elnino-v1.0.5.elf",
+      "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ElNinoAutoloader_elnino-v1.0.5.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.5/eymenhuda-elninoautoloader.elf",
+      "description": "Offline ElNino WebKit autoloader for PS5 14.00-14.42 that installs a homescreen jailbreak app and hands off to the autoloader/Payload Manager.",
+      "last_update": "2026-12-25",
+      "version": "elnino-v1.0.5",
+      "category": "Jailbreak",
+      "checksum": "55a6cbf5a974d3efe01324bb8bffa86e62aae25eebb4eca08c8efeef4625565e",
+      "icon_key": "03ecae41109245b23996a5f21347695de5f2325d4252a06ae35a317d7478c05e"
     }
   ]
 }
