@@ -16,8 +16,6 @@ def load_payloads():
     return load_catalog()
 
 def save_payloads(payloads):
-    from add_payload import reorder_item
-    payloads = [reorder_item(p) for p in payloads]
     save_catalog(payloads)
 
 def list_payloads(payloads):

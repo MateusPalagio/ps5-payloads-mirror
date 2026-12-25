@@ -2,51 +2,45 @@ name: Automated Payloads Mirror
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Daily at midnight UTC
-  workflow_dispatch: # Manual trigger
+    - cron: '0 0 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: payloads-mirror
+  cancel-in-progress: false
+
 jobs:
   update-mirror:
+    if: github.repository == 'MateusPalagio/ps5-payloads-mirror' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
-
-      - name: Test separate icon catalogs
-        run: python3 -m unittest discover -s tests
-
-      - name: Run Payloads Update Script
+          python-version: '3.13'
+      - name: Test catalogs and asset selection
+        run: python -m unittest discover -s tests
+      - name: Publish verified files
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python update_payloads.py
-
-      - name: Create and Update payloads-mirror Release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          # Create release if it doesn't exist
-          gh release create payloads-mirror --title "Payloads Mirror" --notes "Automated mirror of payloads." || true
-
-          # Upload all payload binaries
-          if [ -d "payloads" ] && [ "$(ls -A payloads)" ]; then
-            echo "Uploading payloads to release..."
-            gh release upload payloads-mirror payloads/* --clobber
-          else
-            echo "No payloads to upload."
-          fi
-
-      - name: Commit and Push payloads.json
+          gh release view payloads-mirror >/dev/null || gh release create payloads-mirror --title "PS5 Payloads Mirror" --notes "ShadowMountPlus and Kacpers-ViceTuner"
+          python update_payloads.py --publish
+          python -m unittest discover -s tests
+      - name: Publish updated catalogs
         run: |
           git config user.name "github-actions[bot]"
-          git add payloads.json payloads_v2.json icons.json README.md download_stats.json
-          git commit -m "Auto-update payloads.json metadata" || echo "No changes to commit"
-          git push
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add payloads.json payloads_v2.json README.md download_stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified PS5 catalogs"
+            git push origin HEAD:main
+          fi
+      - name: Retire superseded versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python update_payloads.py --cleanup
