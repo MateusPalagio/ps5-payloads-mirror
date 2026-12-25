@@ -40,15 +40,15 @@
   },
   {
     "name": "Kacpers-ViceTuner",
-    "filename": "KacpersViceTuner_v2.5.4.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.5.4.elf",
+    "filename": "KacpersViceTuner_v2.6.0.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.6.0.elf",
     "source": "https://github.com/KacperFR/Kacpers-ViceTuner/releases",
-    "source_direct": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.5.4/KacpersViceTuner_v2.5.4.elf",
+    "source_direct": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.6.0/KacpersViceTuner_v2.6.0.elf",
     "description": "Adjusts graphics and performance settings for GTA VI.",
-    "last_update": "2026-12-24",
-    "version": "v2.5.4",
+    "last_update": "2026-12-25",
+    "version": "v2.6.0",
     "category": "Games",
-    "checksum": "72b52e469e8c55138dbd99e7c1418b7c8f17f83175ba0f5b230e6174cb8a696d",
+    "checksum": "c9d05545d2cb8d9eeb1d72c9e956a34d3e67b31d09fa4941e5895acc0a7139f4",
     "icon_key": "9d4510a1d84dd5be4c088c49ec3ae8ea34f0011cdefc6d063483f57fb8037cc0"
   }
 ]
