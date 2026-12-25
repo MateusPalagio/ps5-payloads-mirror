@@ -25,6 +25,7 @@ def add_payload(identifier):
         current[entry["id"]] = entry
     if not set(current) <= set(SOURCES):
         raise ValueError("Unexpected catalog entry")
+    in_v2 = identifier in current
     remaining = list(legacy)
     missing_legacy = False
     for key, entry in current.items():
@@ -35,7 +36,7 @@ def add_payload(identifier):
             if key != identifier:
                 raise ValueError("Catalogs disagree on the other entry")
             missing_legacy = True
-    if identifier in current:
+    if in_v2:
         if remaining or not missing_legacy:
             raise ValueError("Catalogs disagree on the other entry")
     else:
@@ -54,8 +55,13 @@ def add_payload(identifier):
             item["url"] != f"https://github.com/{REPO}/releases/download/{TAG}/{filename}" or
             not payload_icon(item)):
         raise ValueError("The surviving entry does not match this mirror")
-    restored = [reorder_item(current[key]) for key in SOURCES]
-    restored.sort(key=lambda p: p["last_update"], reverse=True)
+    if in_v2:
+        order = list(current)
+    else:
+        lookup = {json.dumps(legacy_entry(entry), sort_keys=True): key
+                  for key, entry in current.items()}
+        order = [lookup[json.dumps(entry, sort_keys=True)] for entry in legacy]
+    restored = [reorder_item(current[key]) for key in order]
     save_catalog(restored)
     update_readme(restored)
 
