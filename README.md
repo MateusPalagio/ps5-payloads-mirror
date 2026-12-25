@@ -1,6 +1,7 @@
-# PS5 Payloads Mirror
+# Xanax 14.xx Payloads Mirror
 
-This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) automatically mirrors four PlayStation 5 payloads.
+The new essential Xanax payloads for FW 14.xx, automatically mirrored from their source projects.
+This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) mirrors four PlayStation 5 payloads.
 
 ## Available Payloads
 

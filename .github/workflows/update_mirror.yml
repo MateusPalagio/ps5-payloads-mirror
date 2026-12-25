@@ -28,7 +28,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view payloads-mirror >/dev/null || gh release create payloads-mirror --title "PS5 Payloads Mirror" --notes "Mirrored PS5 payloads"
+          gh release view payloads-mirror >/dev/null || gh release create payloads-mirror --title "Xanax 14.xx Payloads Mirror" --notes "The new essential Xanax payloads for FW 14.xx"
           python update_payloads.py --publish
           python -m unittest discover -s tests
       - name: Publish updated catalogs
