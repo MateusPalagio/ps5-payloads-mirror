@@ -1,4 +1,4 @@
-"""Sync the two selected GitHub releases without executing their files."""
+"""Sync the configured GitHub releases without executing their files."""
 import argparse
 import hashlib
 import json
@@ -16,6 +16,8 @@ TAG = "payloads-mirror"
 SOURCES = {
     "shadowmountplus": ("Fenix46/ShadowMountPlus-14.23", "shadowmountplus.elf", "ShadowMountPlus"),
     "kacpers-vicetuner": ("KacperFR/Kacpers-ViceTuner", "KacpersViceTuner_{tag}.elf", "KacpersViceTuner"),
+    "kstuff-ng-14.xx": ("Fenix46/kstuff-ng-14.xx", "kstuff.elf", "kstuff-ng-14.xx"),
+    "nexhen": ("ItsJokerZz/nexHEN", "nexHEN-PS5.elf", "nexHEN"),
 }
 OUT = Path("payloads")
 STATS = Path("download_stats.json")
@@ -24,7 +26,7 @@ STATS = Path("download_stats.json")
 def selected():
     entries = load_catalog()
     if len(entries) != len(SOURCES) or {p["id"] for p in entries} != set(SOURCES):
-        raise ValueError("Expected only ShadowMountPlus and Kacpers-ViceTuner")
+        raise ValueError("Catalog entries do not match the configured sources")
     return entries
 
 

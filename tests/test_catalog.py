@@ -119,35 +119,40 @@ class MirrorTests(unittest.TestCase):
     def test_restore_missing_entry_in_either_catalog(self):
         files = ("payloads.json", "payloads_v2.json", "README.md", "icons.json")
         originals = {name: Path(name).read_text(encoding="utf-8") for name in files}
+        v2_entries = json.loads(originals["payloads_v2.json"])["payloads"]
+        ids_by_filename = {p["filename"]: p["id"] for p in v2_entries}
         for name in files[:2]:
-            with self.subTest(name=name), tempfile.TemporaryDirectory() as folder:
-                previous = Path.cwd()
-                try:
-                    os.chdir(folder)
-                    for path, data in originals.items():
-                        Path(path).write_text(data, encoding="utf-8")
-                    doc = json.loads(originals[name])
-                    entries = doc if isinstance(doc, list) else doc["payloads"]
-                    removed = entries.pop()
-                    catalog.atomic_json(name, doc)
-                    add_payload(catalog.payload_id(removed["name"]))
-                    for path, data in originals.items():
-                        self.assertEqual(Path(path).read_text(encoding="utf-8"), data)
-                finally:
-                    os.chdir(previous)
+            for index in range(len(v2_entries)):
+                with self.subTest(name=name, index=index), tempfile.TemporaryDirectory() as folder:
+                    previous = Path.cwd()
+                    try:
+                        os.chdir(folder)
+                        for path, data in originals.items():
+                            Path(path).write_text(data, encoding="utf-8")
+                        doc = json.loads(originals[name])
+                        entries = doc if isinstance(doc, list) else doc["payloads"]
+                        removed = entries.pop(index)
+                        identifier = removed.get("id") or ids_by_filename[removed["filename"]]
+                        catalog.atomic_json(name, doc)
+                        add_payload(identifier)
+                        for path, data in originals.items():
+                            self.assertEqual(Path(path).read_text(encoding="utf-8"), data)
+                    finally:
+                        os.chdir(previous)
 
     def test_restore_refuses_unknown_or_existing_entry(self):
         for identifier in ("unknown", "shadowmountplus"):
             with self.assertRaises(ValueError):
                 add_payload(identifier)
 
-    def test_catalogs_and_icons_only_cover_the_two_sources(self):
+    def test_catalogs_and_icons_only_cover_configured_sources(self):
         entries = mirror.selected()
         self.assertEqual(json.loads(Path("payloads.json").read_text(encoding="utf-8")),
                          [catalog.legacy_entry(p) for p in entries])
         icons = catalog.load_icons()
         self.assertEqual(set(icons), {p["icon_key"] for p in entries})
-        sources = {"Fenix46/ShadowMountPlus-14.23", "KacperFR/Kacpers-ViceTuner"}
+        sources = {"Fenix46/ShadowMountPlus-14.23", "KacperFR/Kacpers-ViceTuner",
+                   "Fenix46/kstuff-ng-14.xx", "ItsJokerZz/nexHEN"}
         self.assertEqual({p["source"] for p in entries},
                          {f"https://github.com/{repo}/releases" for repo in sources})
         readme = Path("README.md").read_text(encoding="utf-8")

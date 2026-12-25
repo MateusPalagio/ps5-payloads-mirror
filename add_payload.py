@@ -2,7 +2,7 @@
 import argparse
 import json
 
-from catalog import CATALOG, CATALOG_V2, legacy_entry, payload_icon, payload_id, save_catalog
+from catalog import CATALOG, CATALOG_V2, legacy_entry, payload_icon, save_catalog
 from update_payloads import REPO, SOURCES, TAG, update_readme
 
 
@@ -18,17 +18,32 @@ def add_payload(identifier):
         raise ValueError("Unknown catalog ID")
     entries = json.loads(CATALOG_V2.read_text(encoding="utf-8"))["payloads"]
     legacy = json.loads(CATALOG.read_text(encoding="utf-8"))
-    current = {p["id"]: p for p in entries}
-    older = {payload_id(p["name"]): p for p in legacy}
-    if len(current) != len(entries) or len(older) != len(legacy):
-        raise ValueError("Duplicate catalog entry")
-    if current.keys() ^ older.keys() != {identifier} or current.keys() | older.keys() != set(SOURCES):
-        raise ValueError("Expected exactly one missing entry across the two catalogs")
-    for key in current.keys() & older.keys():
-        if legacy_entry(current[key]) != older[key]:
+    current = {}
+    for entry in entries:
+        if not entry.get("id") or entry["id"] in current:
+            raise ValueError("Duplicate catalog entry")
+        current[entry["id"]] = entry
+    if not set(current) <= set(SOURCES):
+        raise ValueError("Unexpected catalog entry")
+    remaining = list(legacy)
+    missing_legacy = False
+    for key, entry in current.items():
+        expected = legacy_entry(entry)
+        try:
+            remaining.remove(expected)
+        except ValueError:
+            if key != identifier:
+                raise ValueError("Catalogs disagree on the other entry")
+            missing_legacy = True
+    if identifier in current:
+        if remaining or not missing_legacy:
             raise ValueError("Catalogs disagree on the other entry")
-    if identifier not in current:
-        current[identifier] = dict(older[identifier], id=identifier)
+    else:
+        if len(remaining) != 1 or set(current) != set(SOURCES) - {identifier}:
+            raise ValueError("Expected exactly one missing entry across the two catalogs")
+        current[identifier] = dict(remaining[0], id=identifier)
+    if set(current) != set(SOURCES):
+        raise ValueError("Expected exactly one missing entry across the two catalogs")
     item = current[identifier]
     repo, pattern, stem = SOURCES[identifier]
     tag = item["version"]

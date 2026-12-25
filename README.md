@@ -1,6 +1,6 @@
 # PS5 Payloads Mirror
 
-This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) automatically mirrors two PlayStation 5 payloads.
+This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) automatically mirrors four PlayStation 5 payloads.
 
 ## Available Payloads
 
@@ -8,6 +8,8 @@ This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
 | **ShadowMountPlus** | `1.7beta11-14.23.2` | Automatically mounts games from internal and external storage. | `2026-12-25` | [Source](https://github.com/Fenix46/ShadowMountPlus-14.23/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta11-14.23.2.elf) |
+| **ElKerninoStuff** | `v0.1.4` | FPKG support, FSELF loading, and rest-mode handling for PS5 14.xx. | `2026-12-25` | [Source](https://github.com/Fenix46/kstuff-ng-14.xx/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.4.elf) |
+| **nexHEN** | `v1.50` | Homebrew enabler for PS4 and PS5 with a native toolbox, plugins, cheats, game patches and a package installer. | `2026-12-25` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.50.elf) |
 | **Kacpers-ViceTuner** | `v2.5.4` | Adjusts graphics and performance settings for GTA VI. | `2026-12-24` | [Source](https://github.com/KacperFR/Kacpers-ViceTuner/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.5.4.elf) |
 <!-- PAYLOADS_END -->
 
@@ -19,6 +21,11 @@ The ShadowMountPlus fork by Fenix46 builds on Drakmor's work and VoidWhisper's S
 ([credits](https://github.com/Fenix46/ShadowMountPlus-14.23#credits), [license](https://github.com/Fenix46/ShadowMountPlus-14.23/blob/main/LICENSE), [third-party notices](https://github.com/Fenix46/ShadowMountPlus-14.23/blob/main/licenses/SMB-NOTICES.txt)).
 KacperFR maintains Kacpers-ViceTuner, based on HSgod's ViceTuner
 ([credits](https://github.com/KacperFR/Kacpers-ViceTuner#credits), [license](https://github.com/KacperFR/Kacpers-ViceTuner/blob/main/LICENSE)).
+ElKerninoStuff (`kstuff-ng-14.xx`) by Fenix46 is a community continuation and rebrand of kstuff-ng,
+built on sleirsgoevy's original kstuff
+([credits](https://github.com/Fenix46/kstuff-ng-14.xx#credits), [license](https://github.com/Fenix46/kstuff-ng-14.xx/blob/main/LICENSE)).
+nexHEN is maintained by ItsJokerZz
+([credits](https://github.com/ItsJokerZz/nexHEN#credits), [license](https://github.com/ItsJokerZz/nexHEN/blob/main/LICENSE)).
 
 ## Catalog schema & icons
 

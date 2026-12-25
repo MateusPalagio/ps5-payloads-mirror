@@ -1,6 +1,6 @@
 # Payload requests
 
-This fork of [itsPLK's mirror](https://github.com/itsPLK/ps5-payloads-mirror) tracks only Fenix46's ShadowMountPlus and KacperFR's ViceTuner.
+This fork of [itsPLK's mirror](https://github.com/itsPLK/ps5-payloads-mirror) tracks Fenix46's ShadowMountPlus and kstuff-ng-14.xx (ElKerninoStuff), KacperFR's ViceTuner and ItsJokerZz's nexHEN.
 
 ## Rules
 

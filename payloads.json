@@ -13,6 +13,32 @@
     "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
   },
   {
+    "name": "ElKerninoStuff",
+    "filename": "kstuff-ng-14.xx_v0.1.4.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.4.elf",
+    "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+    "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
+    "description": "FPKG support, FSELF loading, and rest-mode handling for PS5 14.xx.",
+    "last_update": "2026-12-25",
+    "version": "v0.1.4",
+    "category": "Jailbreak",
+    "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
+    "icon_key": "8b9ae955456704bf5f0c1994a55470b63bcc5f145dbe83169dae1fa0815c9040"
+  },
+  {
+    "name": "nexHEN",
+    "filename": "nexHEN_v1.50.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.50.elf",
+    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+    "description": "Homebrew enabler for PS4 and PS5 with a native toolbox, plugins, cheats, game patches and a package installer.",
+    "last_update": "2026-12-25",
+    "version": "v1.50",
+    "category": "Jailbreak",
+    "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+    "icon_key": "e197867788acc73c88489eb2beb9493d8a4af5e46e5a1c61bcbff03eba005356"
+  },
+  {
     "name": "Kacpers-ViceTuner",
     "filename": "KacpersViceTuner_v2.5.4.elf",
     "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.5.4.elf",
