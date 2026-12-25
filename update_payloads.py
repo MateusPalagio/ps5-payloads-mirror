@@ -115,10 +115,14 @@ def update_readme(entries):
     start, end = "<!-- PAYLOADS_START -->", "<!-- PAYLOADS_END -->"
     before, table = path.read_text(encoding="utf-8").split(start)
     _, after = table.split(end)
-    rows = ["| Projeto | Versão | Publicação (UTC) | Arquivo |", "| --- | --- | --- | --- |"]
+    rows = [
+        "| Payload | Version | Description | Last Updated | Source | Download |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
     for p in entries:
-        rows.append(f"| [{p['name']}]({p['source']}) | {p['version']} | "
-                    f"{p['last_update']} | [Baixar ELF]({p['url']}) |")
+        description = p["description"].replace("|", r"\|").replace("\n", " ")
+        rows.append(f"| **{p['name']}** | `{p['version']}` | {description} | "
+                    f"`{p['last_update']}` | [Source]({p['source']}) | [Download]({p['url']}) |")
     path.write_text(before + start + "\n" + "\n".join(rows) + "\n" + end + after, encoding="utf-8")
 
 

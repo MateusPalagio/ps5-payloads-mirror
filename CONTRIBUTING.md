@@ -1,6 +1,20 @@
-# Manutenção do espelho
+# Payload requests
 
-O escopo deste fork se limita ao ShadowMountPlus de Fenix46 e ao ViceTuner de KacperFR.
-Se os autores mudarem os nomes dos arquivos, revise o padrão correspondente em `SOURCES` e os testes em `tests/test_mirror.py`. Mantenha os identificadores e os prefixos dos arquivos estáveis.
+This fork of [itsPLK's mirror](https://github.com/itsPLK/ps5-payloads-mirror) tracks only Fenix46's ShadowMountPlus and KacperFR's ViceTuner.
 
-Execute `python -m unittest discover -s tests` e `python update_payloads.py` antes de publicar alterações. A atualização diária só substitui os links depois de verificar os dois arquivos. Uma falha na verificação preserva o catálogo publicado.
+## Rules
+
+1. Keep the existing IDs, file name prefixes and source repositories stable.
+2. Keep both catalogs consistent. The v2 catalog carries IDs and the legacy array omits them.
+3. Preserve author credits, licenses and third-party notices. Keep image data in `icons.json`.
+4. Edit the table format in `update_payloads.py`. The daily update replaces the rows between the README markers.
+
+## What to include in a request
+
+- The affected project, release link and version.
+- The incorrect field and the proposed correction.
+- For an icon or attribution change, a link to the original source.
+
+Run `python -m unittest discover -s tests` from the repository root to check the catalogs and the README.
+Use `python add_payload.py --help` for local recovery if one catalog is missing a single entry.
+The recovery tool uses the other catalog and does not download or publish files.

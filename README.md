@@ -1,25 +1,28 @@
 # PS5 Payloads Mirror
 
-Fork de [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) dedicado ao ShadowMountPlus de Fenix46 e ao ViceTuner de KacperFR.
+This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) automatically mirrors two PlayStation 5 payloads.
 
-[Catálogo v2](https://raw.githubusercontent.com/MateusPalagio/ps5-payloads-mirror/main/payloads_v2.json) · [Catálogo legado](https://raw.githubusercontent.com/MateusPalagio/ps5-payloads-mirror/main/payloads.json) · [Atualizações](https://github.com/MateusPalagio/ps5-payloads-mirror/actions/workflows/update_mirror.yml)
+## Available Payloads
 
 <!-- PAYLOADS_START -->
-| Projeto | Versão | Publicação (UTC) | Arquivo |
-| --- | --- | --- | --- |
-| [ShadowMountPlus](https://github.com/Fenix46/ShadowMountPlus-14.23/releases) | 1.7beta11-14.23.2 | 2026-12-25 | [Baixar ELF](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta11-14.23.2.elf) |
-| [Kacpers-ViceTuner](https://github.com/KacperFR/Kacpers-ViceTuner/releases) | v2.5.4 | 2026-12-24 | [Baixar ELF](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.5.4.elf) |
+| Payload | Version | Description | Last Updated | Source | Download |
+| --- | --- | --- | --- | --- | --- |
+| **ShadowMountPlus** | `1.7beta11-14.23.2` | Automatically mounts games from internal and external storage. | `2026-12-25` | [Source](https://github.com/Fenix46/ShadowMountPlus-14.23/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta11-14.23.2.elf) |
+| **Kacpers-ViceTuner** | `v2.5.4` | Adjusts graphics and performance settings for GTA VI. | `2026-12-24` | [Source](https://github.com/KacperFR/Kacpers-ViceTuner/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.5.4.elf) |
 <!-- PAYLOADS_END -->
 
-O GitHub Actions consulta as releases diariamente às 00h UTC. O espelho aceita apenas os dois arquivos ELF previstos e confere o SHA-256 de cada arquivo antes e depois da publicação. O catálogo v2 mantém os identificadores estáveis e referencia os ícones de [icons.json](icons.json).
+## Support & Suggestions
 
-## Verificação local
+For catalog corrections, see [CONTRIBUTING.md](CONTRIBUTING.md). For issues with a payload, use its source project.
 
-Com Python 3.10 ou superior, execute na raiz do repositório
+The ShadowMountPlus fork by Fenix46 builds on Drakmor's work and VoidWhisper's ShadowMount
+([credits](https://github.com/Fenix46/ShadowMountPlus-14.23#credits), [license](https://github.com/Fenix46/ShadowMountPlus-14.23/blob/main/LICENSE), [third-party notices](https://github.com/Fenix46/ShadowMountPlus-14.23/blob/main/licenses/SMB-NOTICES.txt)).
+KacperFR maintains Kacpers-ViceTuner, based on HSgod's ViceTuner
+([credits](https://github.com/KacperFR/Kacpers-ViceTuner#credits), [license](https://github.com/KacperFR/Kacpers-ViceTuner/blob/main/LICENSE)).
 
-```sh
-python -m unittest discover -s tests
-python update_payloads.py
-```
+## Catalog schema & icons
 
-O segundo comando baixa e verifica os arquivos em `payloads/` sem executá-los ou alterar o repositório remoto.
+[`payloads.json`](https://raw.githubusercontent.com/MateusPalagio/ps5-payloads-mirror/main/payloads.json) provides the legacy array for older clients.
+[`payloads_v2.json`](https://raw.githubusercontent.com/MateusPalagio/ps5-payloads-mirror/main/payloads_v2.json) contains the repository name, the relative `icons_url` and a stable `id` for each payload.
+Each `icon_key` refers to a base64 PNG, JPEG or SVG data URI in [`icons.json`](icons.json).
+Content hashes allow identical images to share a single entry. Release updates preserve these references.
