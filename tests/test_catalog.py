@@ -35,7 +35,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(saved[0]['version'], '2.0')
         self.assertTrue(all('icon' not in entry for entry in saved))
         v2 = json.loads(Path('payloads_v2.json').read_text())
-        self.assertEqual(v2['name'], 'PS5 Payloads')
+        self.assertEqual(v2['name'], 'Xanax 14.xx Payloads')
         self.assertEqual(v2['icons_url'], 'icons.json')
         self.assertEqual(v2['payloads'][0]['version'], '2.0')
         self.assertTrue(all('icon' not in entry for entry in v2['payloads']))

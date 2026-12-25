@@ -114,7 +114,7 @@ def save_catalog(payloads):
     ensure_ids(payloads)
     atomic_json(CATALOG, [legacy_entry(p) for p in payloads])
     atomic_json(CATALOG_V2, {
-        'name': 'PS5 Payloads',
+        'name': 'Xanax 14.xx Payloads',
         'icons_url': 'icons.json',
         'payloads': [{'id': p['id'], **{k: v for k, v in p.items() if k != 'id'}} for p in payloads],
     })
