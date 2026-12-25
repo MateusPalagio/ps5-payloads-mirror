@@ -152,7 +152,7 @@ class MirrorTests(unittest.TestCase):
         icons = catalog.load_icons()
         self.assertEqual(set(icons), {p["icon_key"] for p in entries})
         sources = {"Fenix46/ShadowMountPlus-14.23", "KacperFR/Kacpers-ViceTuner",
-                   "Fenix46/kstuff-ng-14.xx", "ItsJokerZz/nexHEN"}
+                   "Fenix46/kstuff-ng-14.xx", "ItsJokerZz/nexHEN", "geodox/ps5-discord-ng"}
         self.assertEqual({p["source"] for p in entries},
                          {f"https://github.com/{repo}/releases" for repo in sources})
         readme = Path("README.md").read_text(encoding="utf-8")

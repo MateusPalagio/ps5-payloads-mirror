@@ -57,6 +57,20 @@
       "category": "Games",
       "checksum": "c9d05545d2cb8d9eeb1d72c9e956a34d3e67b31d09fa4941e5895acc0a7139f4",
       "icon_key": "9d4510a1d84dd5be4c088c49ec3ae8ea34f0011cdefc6d063483f57fb8037cc0"
+    },
+    {
+      "id": "ps5-discord-ng",
+      "name": "ps5-discord-ng",
+      "filename": "ps5-discord-ng_1.0.7.elf",
+      "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-discord-ng_1.0.7.elf",
+      "source": "https://github.com/geodox/ps5-discord-ng/releases",
+      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.7/ps5-discord-ng.elf",
+      "description": "Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming (up to 4K60) with DAVE E2EE.",
+      "last_update": "2026-12-25",
+      "version": "1.0.7",
+      "category": "Social",
+      "checksum": "cb0f4397febb8ce62c679edc7ac8b0e7cf46d8fa81f8fe26655101dcc367fa02",
+      "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
     }
   ]
 }

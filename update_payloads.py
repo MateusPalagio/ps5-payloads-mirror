@@ -18,6 +18,7 @@ SOURCES = {
     "kacpers-vicetuner": ("KacperFR/Kacpers-ViceTuner", "KacpersViceTuner_{tag}.elf", "KacpersViceTuner"),
     "kstuff-ng-14.xx": ("Fenix46/kstuff-ng-14.xx", "kstuff.elf", "kstuff-ng-14.xx"),
     "nexhen": ("ItsJokerZz/nexHEN", "nexHEN-PS5.elf", "nexHEN"),
+    "ps5-discord-ng": ("geodox/ps5-discord-ng", "ps5-discord-ng.elf", "ps5-discord-ng"),
 }
 OUT = Path("payloads")
 STATS = Path("download_stats.json")
