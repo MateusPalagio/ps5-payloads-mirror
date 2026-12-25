@@ -7,8 +7,8 @@ Fork de [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirr
 <!-- PAYLOADS_START -->
 | Projeto | Versão | Publicação (UTC) | Arquivo |
 | --- | --- | --- | --- |
-| [ShadowMountPlus](https://github.com/Fenix46/ShadowMountPlus-14.23/releases) | 1.7beta11-14.23.2 | 2026-12-25 | [Baixar ELF](https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf) |
-| [Kacpers-ViceTuner](https://github.com/KacperFR/Kacpers-ViceTuner/releases) | v2.5.4 | 2026-12-24 | [Baixar ELF](https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.5.4/KacpersViceTuner_v2.5.4.elf) |
+| [ShadowMountPlus](https://github.com/Fenix46/ShadowMountPlus-14.23/releases) | 1.7beta11-14.23.2 | 2026-12-25 | [Baixar ELF](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta11-14.23.2.elf) |
+| [Kacpers-ViceTuner](https://github.com/KacperFR/Kacpers-ViceTuner/releases) | v2.5.4 | 2026-12-24 | [Baixar ELF](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.5.4.elf) |
 <!-- PAYLOADS_END -->
 
 O GitHub Actions consulta as releases diariamente às 00h UTC. O espelho aceita apenas os dois arquivos ELF previstos e confere o SHA-256 de cada arquivo antes e depois da publicação. O catálogo v2 mantém os identificadores estáveis e referencia os ícones de [icons.json](icons.json).
