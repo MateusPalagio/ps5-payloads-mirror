@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 
 import catalog
-from add_payload import add_payload
+from add_payload import add_payload, document_project
 import update_payloads as mirror
 
 class CatalogTests(unittest.TestCase):
@@ -103,6 +103,38 @@ class CatalogTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 catalog.save_catalog(entries)
             self.assertFalse(Path('payloads_v2.json').exists())
+
+
+class DirectoryTests(unittest.TestCase):
+    def setUp(self):
+        self.entries = mirror.selected()
+        self.path = Path("README.md")
+        self.before = self.path.read_text(encoding="utf-8")
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.addCleanup(os.chdir, Path.cwd())
+        os.chdir(temp.name)
+        self.path.write_text(self.before, encoding="utf-8")
+
+    def test_form_updates_a_single_row_and_survives_refresh(self):
+        document_project("Example | A", "1.0", "Título", "Ana")
+        document_project("EXAMPLE | A", "2.0", "Linha\núnica", "Ana & João")
+        document_project("Example B", "1", "<test>", "@author")
+        result = self.path.read_text(encoding="utf-8")
+        self.assertEqual(result.count("| EXAMPLE &#124; A | 2.0 | Linha única | Ana &#38; João |"), 1)
+        self.assertNotIn("| Example &#124; A | 1.0 |", result)
+        self.assertIn("| Example B | 1 | &#60;test&#62; | &#64;author |", result)
+        self.assertEqual(result.split("<!-- PROJECTS_START -->")[0],
+                         self.before.split("<!-- PROJECTS_START -->")[0])
+        mirror.update_readme(self.entries)
+        self.assertEqual(self.path.read_text(encoding="utf-8"), result)
+        self.assertEqual(list(Path.cwd().iterdir()), [self.path.resolve()])
+
+    def test_invalid_entries_leave_readme_unchanged(self):
+        for value in ("   ", "A" * 241, "https://example.org"):
+            with self.assertRaises(ValueError):
+                document_project("Test", "1", value, "Author")
+        self.assertEqual(self.path.read_text(encoding="utf-8"), self.before)
 
 
 class MirrorTests(unittest.TestCase):
