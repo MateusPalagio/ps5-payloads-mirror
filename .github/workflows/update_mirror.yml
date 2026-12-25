@@ -4,27 +4,6 @@ on:
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
-    inputs:
-      operation:
-        description: 'Operação'
-        type: choice
-        required: true
-        default: 'Cadastrar no README'
-        options:
-          - 'Cadastrar no README'
-          - 'Atualizar espelho'
-      project:
-        description: 'Nome do projeto (repita o nome para atualizar)'
-        type: string
-      version:
-        description: 'Versão'
-        type: string
-      description:
-        description: 'Descrição curta, sem links'
-        type: string
-      credits:
-        description: 'Autor ou créditos'
-        type: string
 
 permissions:
   contents: write
@@ -34,44 +13,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  document-project:
-    if: >-
-      github.repository == 'MateusPalagio/ps5-payloads-mirror' &&
-      github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' &&
-      inputs.operation == 'Cadastrar no README'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.13'
-      - name: Registrar projeto no README
-        env:
-          PROJECT_NAME: ${{ inputs.project }}
-          PROJECT_VERSION: ${{ inputs.version }}
-          PROJECT_DESCRIPTION: ${{ inputs.description }}
-          PROJECT_CREDITS: ${{ inputs.credits }}
-        run: python add_payload.py --document
-      - name: Check documentation and catalogs
-        run: python -m unittest discover -s tests
-      - name: Publish README only
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- README.md
-          if ! git diff --cached --quiet; then
-            git commit -m "Update project directory in README"
-            git push origin HEAD:main
-          fi
-
   update-mirror:
-    if: >-
-      github.repository == 'MateusPalagio/ps5-payloads-mirror' &&
-      github.ref == 'refs/heads/main' &&
-      (github.event_name == 'schedule' || inputs.operation == 'Atualizar espelho')
+    if: github.repository == 'MateusPalagio/ps5-payloads-mirror' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

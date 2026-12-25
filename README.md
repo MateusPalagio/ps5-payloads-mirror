@@ -11,17 +11,6 @@ This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads
 | **Kacpers-ViceTuner** | `v2.5.4` | Adjusts graphics and performance settings for GTA VI. | `2026-12-24` | [Source](https://github.com/KacperFR/Kacpers-ViceTuner/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.5.4.elf) |
 <!-- PAYLOADS_END -->
 
-### Project directory
-
-[Register or update a project](https://github.com/MateusPalagio/ps5-payloads-mirror/actions/workflows/update_mirror.yml) · [Instructions](CONTRIBUTING.md#project-directory)
-
-Entries here are public documentation only. They do not appear in either download catalog.
-
-<!-- PROJECTS_START -->
-| Project | Version | Description | Credits |
-| --- | --- | --- | --- |
-<!-- PROJECTS_END -->
-
 ## Support & Suggestions
 
 For catalog corrections, see [CONTRIBUTING.md](CONTRIBUTING.md). For issues with a payload, use its source project.
