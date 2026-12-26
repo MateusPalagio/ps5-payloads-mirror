@@ -1,5 +1,44 @@
 [
   {
+    "name": "ElKerninoStuff",
+    "filename": "kstuff-ng-14.xx_v0.1.5.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.5.elf",
+    "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+    "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.5/kstuff.elf",
+    "description": "FPKG support, FSELF loading, and rest-mode handling for PS5 14.xx.",
+    "last_update": "2026-12-26",
+    "version": "v0.1.5",
+    "category": "Jailbreak",
+    "checksum": "0c6c39e512a52aba6f5075dbb699a60aa76f9848e13e4f323e7f4115c577a7c2",
+    "icon_key": "8b9ae955456704bf5f0c1994a55470b63bcc5f145dbe83169dae1fa0815c9040"
+  },
+  {
+    "name": "Kacpers-ViceTuner",
+    "filename": "KacpersViceTuner_v2.7.3.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.7.3.elf",
+    "source": "https://github.com/KacperFR/Kacpers-ViceTuner/releases",
+    "source_direct": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.7.3/KacpersViceTuner_v2.7.3.elf",
+    "description": "Adjusts graphics and performance settings for GTA VI.",
+    "last_update": "2026-12-26",
+    "version": "v2.7.3",
+    "category": "Games",
+    "checksum": "11f32fe77f1976e62c81d27f8021c5f332aa6077bd9e68dc68adeb7f2469555e",
+    "icon_key": "9d4510a1d84dd5be4c088c49ec3ae8ea34f0011cdefc6d063483f57fb8037cc0"
+  },
+  {
+    "name": "ElNino-Autoloader",
+    "filename": "ElNinoAutoloader_elnino-v1.0.6.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ElNinoAutoloader_elnino-v1.0.6.elf",
+    "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+    "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
+    "description": "Offline ElNino WebKit autoloader for PS5 14.00-14.42 that installs a homescreen jailbreak app and hands off to the autoloader/Payload Manager.",
+    "last_update": "2026-12-26",
+    "version": "elnino-v1.0.6",
+    "category": "Jailbreak",
+    "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
+    "icon_key": "03ecae41109245b23996a5f21347695de5f2325d4252a06ae35a317d7478c05e"
+  },
+  {
     "name": "ShadowMountPlus",
     "filename": "ShadowMountPlus_1.7beta11-14.23.2.elf",
     "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta11-14.23.2.elf",
@@ -11,19 +50,6 @@
     "category": "Games",
     "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
     "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-  },
-  {
-    "name": "ElKerninoStuff",
-    "filename": "kstuff-ng-14.xx_v0.1.4.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.4.elf",
-    "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-    "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
-    "description": "FPKG support, FSELF loading, and rest-mode handling for PS5 14.xx.",
-    "last_update": "2026-12-25",
-    "version": "v0.1.4",
-    "category": "Jailbreak",
-    "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
-    "icon_key": "8b9ae955456704bf5f0c1994a55470b63bcc5f145dbe83169dae1fa0815c9040"
   },
   {
     "name": "nexHEN",
@@ -39,19 +65,6 @@
     "icon_key": "e197867788acc73c88489eb2beb9493d8a4af5e46e5a1c61bcbff03eba005356"
   },
   {
-    "name": "Kacpers-ViceTuner",
-    "filename": "KacpersViceTuner_v2.6.0.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/KacpersViceTuner_v2.6.0.elf",
-    "source": "https://github.com/KacperFR/Kacpers-ViceTuner/releases",
-    "source_direct": "https://github.com/KacperFR/Kacpers-ViceTuner/releases/download/v2.6.0/KacpersViceTuner_v2.6.0.elf",
-    "description": "Adjusts graphics and performance settings for GTA VI.",
-    "last_update": "2026-12-25",
-    "version": "v2.6.0",
-    "category": "Games",
-    "checksum": "c9d05545d2cb8d9eeb1d72c9e956a34d3e67b31d09fa4941e5895acc0a7139f4",
-    "icon_key": "9d4510a1d84dd5be4c088c49ec3ae8ea34f0011cdefc6d063483f57fb8037cc0"
-  },
-  {
     "name": "ps5-discord-ng",
     "filename": "ps5-discord-ng_1.0.7.elf",
     "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-discord-ng_1.0.7.elf",
@@ -63,18 +76,5 @@
     "category": "Social",
     "checksum": "cb0f4397febb8ce62c679edc7ac8b0e7cf46d8fa81f8fe26655101dcc367fa02",
     "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
-  },
-  {
-    "name": "ElNino-Autoloader",
-    "filename": "ElNinoAutoloader_elnino-v1.0.5.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ElNinoAutoloader_elnino-v1.0.5.elf",
-    "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
-    "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.5/eymenhuda-elninoautoloader.elf",
-    "description": "Offline ElNino WebKit autoloader for PS5 14.00-14.42 that installs a homescreen jailbreak app and hands off to the autoloader/Payload Manager.",
-    "last_update": "2026-12-25",
-    "version": "elnino-v1.0.5",
-    "category": "Jailbreak",
-    "checksum": "55a6cbf5a974d3efe01324bb8bffa86e62aae25eebb4eca08c8efeef4625565e",
-    "icon_key": "03ecae41109245b23996a5f21347695de5f2325d4252a06ae35a317d7478c05e"
   }
 ]

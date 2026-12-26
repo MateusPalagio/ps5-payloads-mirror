@@ -2,5 +2,17 @@
   "KacpersViceTuner_v2.5.4.elf": {
     "download_count": 4,
     "retired_at": "2026-12-25"
+  },
+  "ElNinoAutoloader_elnino-v1.0.5.elf": {
+    "download_count": 2,
+    "retired_at": "2026-12-26"
+  },
+  "KacpersViceTuner_v2.6.0.elf": {
+    "download_count": 5,
+    "retired_at": "2026-12-26"
+  },
+  "kstuff-ng-14.xx_v0.1.4.elf": {
+    "download_count": 3,
+    "retired_at": "2026-12-26"
   }
 }
