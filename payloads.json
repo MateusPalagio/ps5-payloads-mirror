@@ -5,12 +5,14 @@
     "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.5.elf",
     "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
     "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.5/kstuff.elf",
-    "description": "FPKG support, FSELF loading, and rest-mode handling for PS5 14.xx.",
+    "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng (FPKG, FSELF, integrated rest-mode handling).",
     "last_update": "2026-12-26",
     "version": "v0.1.5",
-    "category": "Jailbreak",
+    "category": "Kernel Exploit",
     "checksum": "0c6c39e512a52aba6f5075dbb699a60aa76f9848e13e4f323e7f4115c577a7c2",
-    "icon_key": "8b9ae955456704bf5f0c1994a55470b63bcc5f145dbe83169dae1fa0815c9040"
+    "icon_key": "192928e571acd644670dd84e28e22420fd3c00fa0ccb657bb17cee28f5bf5212",
+    "author": "Fenix46",
+    "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md"
   },
   {
     "name": "Kacpers-ViceTuner",

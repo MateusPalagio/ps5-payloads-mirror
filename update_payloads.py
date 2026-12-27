@@ -62,6 +62,7 @@ def metadata(entry, release):
         "description": entry["description"], "last_update": release["published_at"][:10],
         "version": tag, "category": entry["category"], "checksum": digest[7:],
         "icon_key": entry["icon_key"],
+        **{key: entry[key] for key in ("author", "details_url", "release_notes") if key in entry},
     }
 
 

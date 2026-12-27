@@ -8,7 +8,8 @@ from update_payloads import REPO, SOURCES, TAG, update_readme
 
 def reorder_item(item):
     order = ("id", "name", "filename", "url", "source", "source_direct", "asset_pattern",
-             "extract_file", "description", "last_update", "version", "category", "checksum", "icon_key")
+             "extract_file", "description", "last_update", "version", "category", "checksum", "icon_key",
+             "author", "details_url", "release_notes")
     return {**{key: item[key] for key in order if key in item}, **item}
 
 
