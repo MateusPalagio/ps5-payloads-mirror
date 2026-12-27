@@ -1,7 +1,7 @@
 # Xanax 14.xx Payloads Mirror
 
 The new essential Xanax payloads for FW 14.xx, automatically mirrored from their source projects.
-This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) mirrors six PlayStation 5 payloads.
+This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) mirrors seven PlayStation 5 payloads.
 
 ## Available Payloads
 
@@ -14,6 +14,7 @@ This fork of [itsPLK/ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads
 | **ShadowMountPlus** | `1.7beta11-14.23.2` | Automatically mounts games from internal and external storage. | `2026-12-25` | [Source](https://github.com/Fenix46/ShadowMountPlus-14.23/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta11-14.23.2.elf) |
 | **nexHEN** | `v1.50` | Homebrew enabler for PS4 and PS5 with a native toolbox, plugins, cheats, game patches and a package installer. | `2026-12-25` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.50.elf) |
 | **ps5-discord-ng** | `1.0.7` | Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming (up to 4K60) with DAVE E2EE. | `2026-12-25` | [Source](https://github.com/geodox/ps5-discord-ng/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-discord-ng_1.0.7.elf) |
+| **kstuff-ng** | `v1.06` | EchoStretch's kstuff-ng build for PS5 14.00-14.42 with FPKG support, FSELF loading, and rest-mode handling. | `2026-12-26` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download](https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf) |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
@@ -27,6 +28,9 @@ KacperFR maintains Kacpers-ViceTuner, based on HSgod's ViceTuner
 ElKerninoStuff (`kstuff-ng-14.xx`) by Fenix46 is a community continuation and rebrand of kstuff-ng,
 built on sleirsgoevy's original kstuff
 ([credits](https://github.com/Fenix46/kstuff-ng-14.xx#credits), [license](https://github.com/Fenix46/kstuff-ng-14.xx/blob/main/LICENSE)).
+kstuff-ng by EchoStretch is built on sleirsgoevy's original kstuff, with contributions from
+AsakuraFuuko, drakmor and others, under the GPL-3.0 license
+([credits](https://github.com/EchoStretch/kstuff-ng#credits), [license](https://github.com/EchoStretch/kstuff-ng/blob/main/LICENSE)).
 nexHEN is maintained by ItsJokerZz
 ([credits](https://github.com/ItsJokerZz/nexHEN#credits), [license](https://github.com/ItsJokerZz/nexHEN/blob/main/LICENSE)).
 ps5-discord-ng is maintained by geodox under the MIT license

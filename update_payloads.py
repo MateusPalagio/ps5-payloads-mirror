@@ -17,6 +17,7 @@ SOURCES = {
     "shadowmountplus": ("Fenix46/ShadowMountPlus-14.23", "shadowmountplus.elf", "ShadowMountPlus"),
     "kacpers-vicetuner": ("KacperFR/Kacpers-ViceTuner", "KacpersViceTuner_{tag}.elf", "KacpersViceTuner"),
     "kstuff-ng-14.xx": ("Fenix46/kstuff-ng-14.xx", "kstuff.elf", "kstuff-ng-14.xx"),
+    "kstuff-ng": ("EchoStretch/kstuff-ng", "kstuff-14xx.elf", "kstuff-ng"),
     "nexhen": ("ItsJokerZz/nexHEN", "nexHEN-PS5.elf", "nexHEN"),
     "ps5-discord-ng": ("geodox/ps5-discord-ng", "ps5-discord-ng.elf", "ps5-discord-ng"),
     "elnino-autoloader": ("eymenhuda/elnino-autoloader", "eymenhuda-elninoautoloader.elf", "ElNinoAutoloader"),

@@ -76,5 +76,18 @@
     "category": "Social",
     "checksum": "cb0f4397febb8ce62c679edc7ac8b0e7cf46d8fa81f8fe26655101dcc367fa02",
     "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
+  },
+  {
+    "name": "kstuff-ng",
+    "filename": "kstuff-ng_v1.06.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+    "description": "EchoStretch's kstuff-ng build for PS5 14.00-14.42 with FPKG support, FSELF loading, and rest-mode handling.",
+    "last_update": "2026-12-26",
+    "version": "v1.06",
+    "category": "Jailbreak",
+    "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+    "icon_key": "d857cdbcbbb6e0459a4fb532cdc88b13e028e50db2c1a847ac8fd643a76c63d1"
   }
 ]
