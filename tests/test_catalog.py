@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import tempfile
 import unittest
+import urllib.error
 from unittest.mock import patch
 
 import catalog
@@ -183,6 +184,26 @@ class MirrorTests(unittest.TestCase):
                     mirror.metadata(p, dict(release, assets=[dict(asset, **bad)]))
             with self.assertRaises(ValueError):
                 mirror.metadata(p, dict(release, assets=[asset, asset]))
+
+    def test_missing_upstream_keeps_last_known_entry(self):
+        entry = next(p for p in mirror.selected() if p["id"] == "kacpers-vicetuner")
+        url = "https://api.github.com/repos/KacperFR/Kacpers-ViceTuner/releases/latest"
+        error = urllib.error.HTTPError(url, 404, "Not Found", {}, io.BytesIO(b""))
+        try:
+            with patch.object(mirror, "latest", side_effect=error), \
+                    patch.object(mirror, "download") as download:
+                self.assertEqual(mirror.update_entry(entry), entry)
+                download.assert_not_called()
+        finally:
+            error.close()
+        for code in (403, 500):
+            error = urllib.error.HTTPError(url, code, "Error", {}, io.BytesIO(b""))
+            try:
+                with patch.object(mirror, "latest", side_effect=error), \
+                        self.assertRaises(urllib.error.HTTPError):
+                    mirror.update_entry(entry)
+            finally:
+                error.close()
 
     def test_reject_bad_checksum(self):
         with patch("urllib.request.urlopen", return_value=io.BytesIO(b"\x7fELFcorrupt")):

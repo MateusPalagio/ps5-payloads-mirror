@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
@@ -79,6 +80,20 @@ def download(entry):
     print(f"SHA-256 OK: {path}")
 
 
+def update_entry(entry):
+    repo = SOURCES[entry["id"]][0]
+    try:
+        release = latest(repo)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            print(f"Upstream unavailable (404) for {entry['id']}; keeping {entry['filename']}")
+            return entry
+        raise
+    item = metadata(entry, release)
+    download(item)
+    return item
+
+
 def gh(*args):
     return subprocess.check_output(["gh", *args], text=True, encoding="utf-8")
 
@@ -147,11 +162,7 @@ def main():
         for asset in stale_assets(mirror_assets(), entries):
             gh("api", "-X", "DELETE", f"repos/{REPO}/releases/assets/{asset['id']}")
         return
-    updated = []
-    for entry in entries:
-        item = metadata(entry, latest(SOURCES[entry["id"]][0]))
-        download(item)
-        updated.append(item)
+    updated = [update_entry(entry) for entry in entries]
     if args.publish:
         publish(updated)
     if args.publish or args.direct:
