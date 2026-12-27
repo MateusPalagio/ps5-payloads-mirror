@@ -1,18 +1,31 @@
 [
   {
     "name": "ElKerninoStuff",
-    "filename": "kstuff-ng-14.xx_v0.1.5.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.5.elf",
+    "filename": "kstuff-ng-14.xx_v0.1.6.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.6.elf",
     "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-    "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.5/kstuff.elf",
+    "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.6/kstuff.elf",
     "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng (FPKG, FSELF, integrated rest-mode handling).",
-    "last_update": "2026-12-26",
-    "version": "v0.1.5",
+    "last_update": "2026-12-27",
+    "version": "v0.1.6",
     "category": "Kernel Exploit",
-    "checksum": "0c6c39e512a52aba6f5075dbb699a60aa76f9848e13e4f323e7f4115c577a7c2",
+    "checksum": "d9fed3a5a854c1b8a4dc24e5ad69e7fe4b33e60bda374d710b49d60f53dc74b9",
     "icon_key": "192928e571acd644670dd84e28e22420fd3c00fa0ccb657bb17cee28f5bf5212",
     "author": "Fenix46",
     "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md"
+  },
+  {
+    "name": "ElNino-Autoloader",
+    "filename": "ElNinoAutoloader_elnino-v1.0.7.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ElNinoAutoloader_elnino-v1.0.7.elf",
+    "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+    "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+    "description": "Offline ElNino WebKit autoloader for PS5 14.00-14.42 that installs a homescreen jailbreak app and hands off to the autoloader/Payload Manager.",
+    "last_update": "2026-12-27",
+    "version": "elnino-v1.0.7",
+    "category": "Jailbreak",
+    "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
+    "icon_key": "03ecae41109245b23996a5f21347695de5f2325d4252a06ae35a317d7478c05e"
   },
   {
     "name": "Kacpers-ViceTuner",
@@ -28,17 +41,17 @@
     "icon_key": "9d4510a1d84dd5be4c088c49ec3ae8ea34f0011cdefc6d063483f57fb8037cc0"
   },
   {
-    "name": "ElNino-Autoloader",
-    "filename": "ElNinoAutoloader_elnino-v1.0.6.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/ElNinoAutoloader_elnino-v1.0.6.elf",
-    "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
-    "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
-    "description": "Offline ElNino WebKit autoloader for PS5 14.00-14.42 that installs a homescreen jailbreak app and hands off to the autoloader/Payload Manager.",
+    "name": "kstuff-ng",
+    "filename": "kstuff-ng_v1.06.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+    "description": "EchoStretch's kstuff-ng build for PS5 14.00-14.42 with FPKG support, FSELF loading, and rest-mode handling.",
     "last_update": "2026-12-26",
-    "version": "elnino-v1.0.6",
+    "version": "v1.06",
     "category": "Jailbreak",
-    "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
-    "icon_key": "03ecae41109245b23996a5f21347695de5f2325d4252a06ae35a317d7478c05e"
+    "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+    "icon_key": "d857cdbcbbb6e0459a4fb532cdc88b13e028e50db2c1a847ac8fd643a76c63d1"
   },
   {
     "name": "ShadowMountPlus",
@@ -78,18 +91,5 @@
     "category": "Social",
     "checksum": "cb0f4397febb8ce62c679edc7ac8b0e7cf46d8fa81f8fe26655101dcc367fa02",
     "icon_key": "a944ed88a5de52d05cbeb75a7f1f3e2d7f9e05d4b523bef3f98c8a319e8427a2"
-  },
-  {
-    "name": "kstuff-ng",
-    "filename": "kstuff-ng_v1.06.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf",
-    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
-    "description": "EchoStretch's kstuff-ng build for PS5 14.00-14.42 with FPKG support, FSELF loading, and rest-mode handling.",
-    "last_update": "2026-12-26",
-    "version": "v1.06",
-    "category": "Jailbreak",
-    "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
-    "icon_key": "d857cdbcbbb6e0459a4fb532cdc88b13e028e50db2c1a847ac8fd643a76c63d1"
   }
 ]
