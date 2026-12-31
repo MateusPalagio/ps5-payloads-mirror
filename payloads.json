@@ -1,15 +1,15 @@
 [
   {
     "name": "ElKerninoStuff",
-    "filename": "kstuff-ng-14.xx_v0.1.8.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.8.elf",
+    "filename": "kstuff-ng-14.xx_v0.1.9.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.1.9.elf",
     "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-    "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+    "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
     "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng (FPKG, FSELF, integrated rest-mode handling).",
-    "last_update": "2026-12-29",
-    "version": "v0.1.8",
+    "last_update": "2026-12-30",
+    "version": "v0.1.9",
     "category": "Kernel Exploit",
-    "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
+    "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
     "icon_key": "192928e571acd644670dd84e28e22420fd3c00fa0ccb657bb17cee28f5bf5212",
     "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md"
   },
