@@ -42,5 +42,9 @@
   "kstuff-ng-14.xx_v0.1.9.elf": {
     "download_count": 1,
     "retired_at": "2027-01-01"
+  },
+  "nexHEN_v1.50.elf": {
+    "download_count": 4,
+    "retired_at": "2027-01-02"
   }
 }

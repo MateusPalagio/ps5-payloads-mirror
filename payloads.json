@@ -1,5 +1,18 @@
 [
   {
+    "name": "nexHEN",
+    "filename": "nexHEN_v2.00.elf",
+    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v2.00.elf",
+    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
+    "description": "Homebrew enabler for PS4 and PS5 with a native toolbox, plugins, cheats, game patches and a package installer.",
+    "last_update": "2027-01-02",
+    "version": "v2.00",
+    "category": "Jailbreak",
+    "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e",
+    "icon_key": "e197867788acc73c88489eb2beb9493d8a4af5e46e5a1c61bcbff03eba005356"
+  },
+  {
     "name": "ElKerninoStuff",
     "filename": "kstuff-ng-14.xx_v0.2.0.elf",
     "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng-14.xx_v0.2.0.elf",
@@ -64,19 +77,6 @@
     "category": "Games",
     "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
     "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-  },
-  {
-    "name": "nexHEN",
-    "filename": "nexHEN_v1.50.elf",
-    "url": "https://github.com/MateusPalagio/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.50.elf",
-    "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-    "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-    "description": "Homebrew enabler for PS4 and PS5 with a native toolbox, plugins, cheats, game patches and a package installer.",
-    "last_update": "2026-12-25",
-    "version": "v1.50",
-    "category": "Jailbreak",
-    "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
-    "icon_key": "e197867788acc73c88489eb2beb9493d8a4af5e46e5a1c61bcbff03eba005356"
   },
   {
     "name": "ps5-discord-ng",
